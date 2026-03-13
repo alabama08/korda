@@ -1,7 +1,7 @@
 const getApiUrl = () => {
   // Check if we're in production
   if (import.meta.env.PROD) {
-    return import.meta.env.VITE_API_URL || 'https://nelly-api.onrender.com/api';
+    return import.meta.env.VITE_API_URL || 'https://korda-api.onrender.com';
   }
   
   // Development mode - use localhost
@@ -10,7 +10,7 @@ const getApiUrl = () => {
 
 const getSocketUrl = () => {
   if (import.meta.env.PROD) {
-    return import.meta.env.VITE_SOCKET_URL || 'https://nelly-api.onrender.com';
+    return import.meta.env.VITE_SOCKET_URL || 'https://korda-api.onrender.com';
   }
   
   return import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000';

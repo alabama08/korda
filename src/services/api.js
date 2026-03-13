@@ -3,7 +3,7 @@ import axios from 'axios';
 // Create axios instance with default config
 // ✅ FIXED: Use import.meta.env for Vite (not process.env)
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:5000/api',
+  baseURL: import.meta.env.VITE_API_URL || 'https://korda-api.onrender.com',
   headers: {
     'Content-Type': 'application/json',
   },
